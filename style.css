@@ -1,0 +1,173 @@
+body {
+    background-color: #F5FFFA;
+    font-family: "Signika", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.header { /*หัวข้อใหญ่*/
+    color: #4682B4;
+    text-shadow: 2px 4px 4px #B0E0E6 ;
+    margin-left: 30px ; /*ระยะห่างขอบซ้าย*/
+    font-size: 40px;
+}
+
+
+
+.header2 { /*หัวข้อย่อย*/
+    color: #4682B4;
+    margin-left: 30px ;
+    text-decoration: underline wavy #708090; /*สร้างขีดเส้นใต้แบบหยักๆ*/
+}
+
+h3 { /*หัวข้อย่อย*/
+    margin-left: 30px ;
+}
+
+.font { /*เนื้อหา*/
+    font-size: 17px;
+    margin-left: 30px ;
+    width: 70% ;
+}
+
+.border-box { /*กล่องข้อความหัวข้อที่1*/
+    width: 60%;
+    font-size: 17px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    text-indent: 45px; /*ย่อหน้าของข้อความ*/
+    border: 3px solid #4682B4; /*สร้างขอบของกรอบ เป็นแบบเส้นทึบ*/
+}
+
+.border-box2 { /*กล่องข้อความหัวข้อที่2*/
+    width: 80%;
+    font-size: 17px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    margin: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    text-indent: 45px;
+    border: 3px solid #4682B4;
+}
+
+.font-size { /*ลิสต์ของหน่วยวัด*/
+    width: 60%;
+    font-size: 17px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    margin: 30px;
+    padding: 10px 10px 10px;
+    border-radius: 10px;
+    text-indent: 45px;
+    border: 3px dashed #4682B4; /*สร้างขอบของกรอบแบบเส้นประ*/
+    list-style-position: inside;
+    list-style-type: disc;
+    display: block;
+}
+
+.font-size2 { /*ลิสต์ของขนาดฟ้อนต์*/
+    width: 60%;
+    box-sizing: border-box;
+    margin-left: 30px ;
+    background-color: #ffffff;
+    padding: 10px 10px 10px;
+    border-radius: 10px;
+    text-indent: 45px;
+    border: 3px dashed #4682B4;
+    list-style-position: inside;
+    list-style-type: disc;
+   
+}
+
+img { /*รูปภาพ*/
+    width: 30%;
+    margin-left: 30px ;
+    border: 5px solid white; /*ทำกรอบขาว*/
+    box-shadow: 0px 0px 4px #708090; /*ทำเงาของกรอบเพื่อให้ชัดขึ้น*/
+}
+
+.scroll { /*ทำกล่องข้อความที่สามารถเลื่อนได้*/
+    white-space: nowrap; /*ให้ข้อความแสดงอยู่บรรทัดเดิม ไม่ว่าจะขนาดหน้าจอเป็นอย่างไร*/
+    padding: 20px;
+    font-size: 20px;
+    width: 400px;
+    margin-left: 30px ;
+    height: 50px;
+    background: white;
+    overflow: scroll; /*ทำให้มันเลื่อนได้*/
+    box-shadow: 0px 0px 2px #708090
+}
+
+.footer { /*ส่วนเท้าเว็บไซต์*/
+    text-align: center;
+    background-color: #4682B4;
+    color: white;
+    padding: 15px;
+    font-size: 14px;
+    width: auto;
+
+}
+
+a.more:link, a.more:visited,a.source:link, a.source:visited{ /*actionเมื่อยังไม่เคยถูกคลิก และเมื่อเคยกดไปแล้ว*/
+    background-color: #87CEEB;
+    color: rgb(255, 255, 255);
+    padding: 14px 25px;
+    border-radius: 50px;
+    text-align: center;
+    text-decoration: none; /*ลบขีดเส้นใต้ออก*/
+    display: inline-block;
+    margin-left: 30px ;
+    margin-top: 10px ;
+    
+}
+
+a.more:hover, a.more:active, a.source:hover, a.source:active { /*actionเมื่อเม้าส์เลื่อนผ่านปุ่ม และเมื่อกดปุ่ม*/
+    background-color: #4682B4;
+}
+
+ul.ulimg { /*ทำลิสต์ข้อความแบบแทรกรูปภาพเข้าไปแทนจุด*/
+    list-style-image: url('images/pencil (1).png'); /*ใช้รูปเป็นสัญลักษณ์หน้าหัวข้อ*/
+    margin-left: 30px ;
+}
+
+.xx-sm { /*ปรับขนาดของข้อความแบบ Absolute */
+    font-size: xx-small;
+}
+
+.x-sm {
+    font-size: x-small;
+}
+
+.sm {
+    font-size: small;
+}
+
+.md {
+    font-size: medium;
+}
+
+.l {
+    font-size: large;
+}
+
+.x-l {
+    font-size: x-large;
+}
+
+.xx-l {
+    font-size: xx-large;
+}
+
+span.bold { /*กำหนดสีคำความหนาของหน่วย*/
+    font-weight: bold;
+    color: #3f739e;
+}
+
+span.bold2 { /*กำหนดสีคำความหนาของFon example*/
+    font-weight: bold;
+    color: #CC0033;
+}
